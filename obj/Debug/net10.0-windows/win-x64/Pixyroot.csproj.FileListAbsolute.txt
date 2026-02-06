@@ -1,0 +1,14 @@
+C:\Users\Caesium\Documents\PixelRooter\bin\Debug\net10.0-windows\win-x64\Pixyroot.exe
+C:\Users\Caesium\Documents\PixelRooter\bin\Debug\net10.0-windows\win-x64\Pixyroot.deps.json
+C:\Users\Caesium\Documents\PixelRooter\bin\Debug\net10.0-windows\win-x64\Pixyroot.runtimeconfig.json
+C:\Users\Caesium\Documents\PixelRooter\bin\Debug\net10.0-windows\win-x64\Pixyroot.dll
+C:\Users\Caesium\Documents\PixelRooter\bin\Debug\net10.0-windows\win-x64\Pixyroot.pdb
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.AssemblyInfoInputs.cache
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.AssemblyInfo.cs
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.csproj.CoreCompileInputs.cache
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.dll
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\refint\Pixyroot.dll
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.pdb
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\Pixyroot.genruntimeconfig.cache
+C:\Users\Caesium\Documents\PixelRooter\obj\Debug\net10.0-windows\win-x64\ref\Pixyroot.dll
